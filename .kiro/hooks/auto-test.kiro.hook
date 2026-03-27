@@ -1,0 +1,12 @@
+{
+  "enabled": true,
+  "name": "Auto Test on Save",
+  "when": {
+    "type": "fileEdited",
+    "patterns": ["src/**/*.ts", "src/**/*.py", "lib/**/*.ts"]
+  },
+  "action": {
+    "type": "ask-kiro",
+    "prompt": "A source file was just edited. Find the corresponding test file (look for *.test.ts, *.spec.ts, test_*.py, or *_test.py matching the source file name). If a test file exists, run just that test file. Report pass/fail results but do not auto-fix failing tests."
+  }
+}

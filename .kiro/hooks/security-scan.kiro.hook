@@ -1,0 +1,12 @@
+{
+  "enabled": true,
+  "name": "Secret Scan on New Files",
+  "when": {
+    "type": "fileCreated",
+    "patterns": ["**/*.ts", "**/*.py", "**/*.js", "**/*.json", "**/*.yaml", "**/*.yml", "**/*.env*", "**/*.toml"]
+  },
+  "action": {
+    "type": "ask-kiro",
+    "prompt": "A new file was just created. Quickly scan it for potential hardcoded secrets: API keys, passwords, tokens, private keys, connection strings. Look for suspicious patterns like long random strings assigned to variables named 'key', 'secret', 'password', 'token', 'credential', 'api_key', or 'connection_string'. If any potential secrets are found, warn immediately and suggest using environment variables instead."
+  }
+}

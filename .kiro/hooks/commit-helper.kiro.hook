@@ -1,0 +1,11 @@
+{
+  "enabled": true,
+  "name": "Commit Message Helper",
+  "when": {
+    "type": "agentStop"
+  },
+  "action": {
+    "type": "ask-kiro",
+    "prompt": "Check if there are unstaged or staged changes using 'git status'. If there are changes, generate a conventional commit message based on 'git diff'. Suggest the full git command but do NOT actually commit. Format: type(scope): description"
+  }
+}

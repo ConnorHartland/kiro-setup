@@ -1,0 +1,11 @@
+{
+  "enabled": true,
+  "name": "PR Summary Generator",
+  "when": {
+    "type": "manual"
+  },
+  "action": {
+    "type": "ask-kiro",
+    "prompt": "Generate a pull request description by: 1) Running 'git log main..HEAD --oneline' to get commits, 2) Running 'git diff main...HEAD --stat' to get changed files, 3) Reading the key changed files to understand the changes. Produce a markdown PR description with sections: ## Summary, ## Changes (bullet list), ## Testing (how to verify), ## Notes (breaking changes, migration steps, etc.)."
+  }
+}

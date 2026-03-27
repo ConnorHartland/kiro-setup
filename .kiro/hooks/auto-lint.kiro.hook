@@ -1,0 +1,12 @@
+{
+  "enabled": true,
+  "name": "Auto Lint on Save",
+  "when": {
+    "type": "fileEdited",
+    "patterns": ["src/**/*.ts", "src/**/*.tsx", "src/**/*.js", "src/**/*.jsx", "**/*.py"]
+  },
+  "action": {
+    "type": "ask-kiro",
+    "prompt": "A file was just edited. Run the project's lint command (check package.json scripts for 'lint', or use ruff for Python) on the changed file only. Fix any lint errors in that file. Do not touch other files."
+  }
+}
